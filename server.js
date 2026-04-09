@@ -19,7 +19,7 @@ const auth =(req, res, next)=>{
 
 // server.get('/',auth, (req, res)=>{
 
-//     res.json({"Name": "Naam to suna hi hoga"})
+//     res.json({"Name": "middleware"})
 
 // })
 
